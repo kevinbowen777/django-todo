@@ -27,6 +27,32 @@ with advance notice in the **Deprecations** section of releases.
 
 .. towncrier release notes start
 
+django-todo 0.3.11 (2026-12-08)
+===============================
+
+New features
+------------
+
+-  (`#664 <https://github.com/kevinbowen777/django-todo/664>`_): Add support for Python 3.15
+
+-  (`#664 <https://github.com/kevinbowen777/django-todo/664>`_): Upgrade Django to 6.1.4
+
+
+Security updated
+----------------
+
+- : Update django-allauth to 65.23.0
+
+- : Update psycopg to 3.3.9
+
+
+Contributor-facing changes
+--------------------------
+
+- : Update coverage to 7.17.5
+
+- : Update djlint to 1.54.2
+
 django-todo 0.3.10 (2026-11-11)
 ===============================
 
